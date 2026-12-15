@@ -37,6 +37,12 @@ changed text must also be added to all five locale files in `src/i18n/`
 |---|------|------|-----------|----------|
 | 11 | [11-anpassung-2.md](done/11-anpassung-2.md) | Password & hero photo, typography (Sloop Script / Alice / Lora), florals & coastal motifs, new page "Infos für Gäste", logo NGHIVAN, NGHIVAN page, icon tiles, menu order, tone of voice per language | 26–37 | ✅ Done (2 open items) |
 
+### 3. Anpassung (`Anpassungen3.pdf` — git-ignored, it contains the password)
+
+| # | File | Area | PDF slides | Status |
+|---|------|------|-----------|----------|
+| 12 | [12-anpassung-3.md](done/12-anpassung-3.md) | Password & hero photo, „Nghivan“ banner, photo caption on one line, dresscode „Eine Inspiration“, FAQ changes, „So fahren wir“, Croatian „ring“ pronunciation | 39–45 | ✅ Done (2 open items) |
+
 ## Progress
 
 Tasks 00–09 are implemented; their files are in [done/](done/) with a status note each.
